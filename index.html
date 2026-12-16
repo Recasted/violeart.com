@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- What Google shows in search results -->
+  <title>Viole — Artist | Original Paintings &amp; Drawings</title>
+  <meta name="description" content="Viole is a painter and artist creating original oil paintings, acrylic and gouache works, graphite and ink drawings. View selected works and enquire about commissions.">
+  <meta name="keywords" content="Viole, Viole art, Viole artist, Viole painter, violeart, paintings, drawings, oil painting, original art, contemporary painter, art commissions, art portfolio">
+  <meta name="author" content="Viole">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://violeart.com/">
+  <meta name="theme-color" content="#ecebe7">
+
+  <!-- How the link looks when shared -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Viole">
+  <meta property="og:title" content="Viole — Paintings &amp; Drawings">
+  <meta property="og:description" content="Selected paintings and drawings by Viole.">
+  <meta property="og:url" content="https://violeart.com/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Tells Google this site belongs to an artist named Viole -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://violeart.com/#viole",
+        "name": "Viole",
+        "jobTitle": "Artist",
+        "description": "Painter and draughtsperson creating original paintings and drawings.",
+        "url": "https://violeart.com/",
+        "knowsAbout": ["Painting", "Drawing", "Oil painting", "Graphite drawing", "Ink drawing"]
+      },
+      {
+        "@type": "WebSite",
+        "name": "Viole — Paintings & Drawings",
+        "url": "https://violeart.com/",
+        "author": { "@id": "https://violeart.com/#viole" }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23111'/%3E%3Ctext y='.78em' x='50' text-anchor='middle' font-size='80' font-family='Arial' font-weight='600' fill='%23ecebe7'%3EV%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hd">
+    <a href="#top" class="hd-name">Viole</a>
+    <span class="hd-what">Paintings &amp; Drawings</span>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- Your work turning slowly in 3D. Drag it, or scroll to spin it. -->
+    <section class="hero">
+      <div class="ring-wrap" id="ring-wrap" aria-hidden="true">
+        <div class="ring" id="ring"></div>
+      </div>
+      <div class="hero-foot">
+        <p class="hero-line">Selected paintings and drawings<br><span id="years"></span></p>
+        <p class="hero-line right">Drag to turn</p>
+      </div>
+      <h1 class="name">Viole</h1>
+    </section>
+
+    <section id="work" class="work">
+      <div class="work-head">
+        <h2>Selected works <span id="count" class="count"></span></h2>
+        <div class="toggle" role="group" aria-label="Layout">
+          <button class="on" data-view="grid">Grid</button>
+          <button data-view="list">List</button>
+        </div>
+      </div>
+      <div id="grid" class="grid"></div>
+      <ol id="list" class="list" hidden></ol>
+    </section>
+
+    <section id="about" class="about">
+      <p class="label">About</p>
+      <div id="about-body" class="about-body">
+        <p>Viole is a painter and draughtsperson working in oil, acrylic, gouache, graphite and ink.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="contact" class="contact">
+    <p class="label">Commissions &amp; enquiries</p>
+    <a id="email" class="mail" href="mailto:hello@violeart.com">hello@violeart.com</a>
+    <div class="contact-row">
+      <a id="instagram" href="https://instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
+      <span>© <span id="year"></span> Viole</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- picture that follows the mouse in list view -->
+  <div class="preview" id="preview" aria-hidden="true"><img alt=""></div>
+
+  <!-- Enlarged view -->
+  <div class="viewer" id="viewer" role="dialog" aria-label="Artwork" aria-hidden="true">
+    <div class="v-bg"></div>
+    <div class="v-stage"><img id="v-img" alt=""></div>
+    <aside class="v-info">
+      <p class="v-count" id="v-count"></p>
+      <h3 id="v-title"></h3>
+      <dl id="v-meta"></dl>
+      <a id="v-enquire" class="v-enquire" href="#">Enquire about this work →</a>
+      <p class="v-hint">Click the work to zoom in</p>
+    </aside>
+    <div class="v-nav">
+      <button id="v-prev">Previous</button>
+      <button id="v-next">Next</button>
+      <button id="v-close">Close</button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
